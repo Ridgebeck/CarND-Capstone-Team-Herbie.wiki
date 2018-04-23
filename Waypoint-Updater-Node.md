@@ -1,1 +1,1 @@
-### Waypoint Updater ROS node ###
+Description of concepts if necessary
