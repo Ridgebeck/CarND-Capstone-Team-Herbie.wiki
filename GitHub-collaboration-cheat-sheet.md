@@ -11,3 +11,5 @@ We will work on different files (ROS nodes) in parallel. Those nodes depend on e
 6. Everyone should update their local master or feature branch after a feature has been merged to make sure you are working with the latest running version. When you are currently working on a feature, make sure you are in the feature branch and merge the master into your feature branch via `git pull origin master`. If you are not working on a feature, (e.g. because you are the one that made the pull request) check out your local master via `git checkout master` and pull the master from the remote via `git pull origin master`.
 
 Repeat the steps for any new feature you want to implement.
+
+![Herbie](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/herbie.jpg)
