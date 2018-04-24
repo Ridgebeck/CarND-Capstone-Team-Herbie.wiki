@@ -12,4 +12,4 @@ We will work on different files (ROS nodes) in parallel. Those nodes depend on e
 
 Repeat the steps for any new feature you want to implement.
 
-![Herbie](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/herbie.jpg)
+![Herbie](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/GitHub_merging.png)
