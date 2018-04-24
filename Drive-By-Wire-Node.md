@@ -1,4 +1,4 @@
-#### Calculating braking torque:
+##### Calculating braking torque:
 
 * Torque = Force * radius / T = F * r
 * Force = mass * acceleration / F = m * a
