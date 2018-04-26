@@ -1,4 +1,4 @@
-Create a linear deceleration profile with waypoints based on the position of the red traffic light.
+Create a linear deceleration profile with waypoints based on the position of the red traffic light relative to the car's position.
 
 ![Linear Deceleration Profile](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/linear_decel.png)
 
