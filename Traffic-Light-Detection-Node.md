@@ -1,1 +1,3 @@
-Description of concepts if necessary
+Example of traffic light classification:
+
+https://github.com/alex-lechner/Traffic-Light-Classification
