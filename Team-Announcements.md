@@ -20,4 +20,4 @@ Friday, 27th of April, 9PM PT
 * installation and setup
 * problems / difficulties
 * timeline and individual availability
-*
+* next meeting and meeting frequency
