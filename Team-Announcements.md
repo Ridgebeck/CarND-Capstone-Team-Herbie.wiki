@@ -11,7 +11,7 @@
 For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/projects/2).
 
 #### Info:
-* Please clone this repo and not the Udacity one
+* Please clone this repo and not the original one from Udacity
 * If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md)
 
 #### Next Meeting:
