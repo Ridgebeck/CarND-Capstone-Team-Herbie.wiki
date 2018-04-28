@@ -1,9 +1,23 @@
-## Welcome to the CarND-Capstone-Team-Herbie wiki!
+### Schedule:
+* Every team member gets an automatic 4 week extension if needed
+* Original target: 10th of May, has to be updated by next meeting
 
-### Driverless Car in 1963:
+### Tasks:
+* Kevin: DBW Node
+* Li: TL detector Node
+* Ming: TL classifier (tensorflow)
+* Nik: Waypoint Updater Node, help with TL classifier
 
-![Herbie](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/herbie.jpg)
+For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/projects/2).
 
-### Driverless Car in 2018:
+### Info:
+* Please clone this repo and not the original one from Udacity
+* If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md)
 
-![Simulator Screenshot](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/simulator_screenshot.png)
+### Next Meeting:
+Friday, 27th of April, 9PM PT
+#### Topics:
+* installation and setup
+* problems / difficulties
+* timeline and individual availability
+* next meeting and meeting frequency
