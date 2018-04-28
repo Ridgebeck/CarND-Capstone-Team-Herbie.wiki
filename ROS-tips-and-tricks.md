@@ -9,5 +9,6 @@
 ** run `roscore`, then run `rqt_console`. In `rqt_console`, you can filter out the messages per node and/or per log level. Node the you need to click the strings to enable them in the `exclude`/`highlight` filters.
 ** You may need to use `rqt_console->settings` to enable the debug messages from some nodes. There is a table in `settings` to do that.
 ** checkout : 
-http://wiki.ros.org/rospy/Overview/Logging 
+http://wiki.ros.org/rospy/Overview/Logging   
+
 http://wiki.ros.org/rqt_console#Filtering_types
