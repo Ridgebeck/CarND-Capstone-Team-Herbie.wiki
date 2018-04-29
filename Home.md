@@ -15,9 +15,7 @@ For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Cap
 * If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md)
 
 ### Next Meeting:
-Friday, 27th of April, 9PM PT
+Sunday, 29th of April, 9PM PT
 #### Topics:
-* installation and setup
-* problems / difficulties
-* timeline and individual availability
-* next meeting and meeting frequency
+* progress on individual nodes
+* performance of simulator when camera images are transmitted
