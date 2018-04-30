@@ -12,7 +12,8 @@ For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Cap
 
 ### Info:
 * Please clone this repo and not the original one from Udacity
-* If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md)
+* Please install the native environment to avoid performance issue with the Simulator interacting with the VM 
+* If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md), check also the forums, or ask on slack
 
 ### Next Meeting:
 Sunday, 29th of April, 9PM PT
