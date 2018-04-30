@@ -3,7 +3,7 @@
 * Original target: 10th of May, has to be updated by next meeting
 
 ### Next Meeting:
-Sunday, 29th of April, 9PM PT
+Monday, 30th of April, 9PM PT
 #### Topics:
 * progress on individual nodes
 * performance of simulator when camera images are transmitted
