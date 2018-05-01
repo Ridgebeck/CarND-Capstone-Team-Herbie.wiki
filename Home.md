@@ -1,13 +1,16 @@
 ### Schedule:
-* Every team member gets an automatic 4 week extension if needed
-* Original target: 10th of May, has to be updated by next meeting
+* Simulator ready version: 6th of May
+* Parking lot optimized version: 11th of May
+* Parking lot optimized version with tensorflow: 18th of May
+* Car optimized version: 23rd of May
 
 ### Next Meeting:
 Monday, 30th of April, 9PM PT
 #### Topics:
 * progress on individual nodes
-* performance of simulator when camera images are transmitted
-* next tasks / to-dos
+* performance of simulator/VM when camera images are transmitted
+* updated schedule
+* problems other teams experienced
 
 ### Tasks:
 * Kevin: DBW Node
