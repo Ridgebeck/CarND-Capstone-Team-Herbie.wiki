@@ -5,7 +5,7 @@
 * car optimized version: 23rd of May
 
 ### Next Meeting:
-Monday, 30th of April, 9PM PT
+Wednesday, 2nd of May, 9PM PT
 #### Topics:
 * progress on individual nodes
 * performance of simulator/VM when camera images are transmitted
