@@ -1,8 +1,8 @@
 ### Schedule:
-* Simulator ready version: 6th of May
-* Parking lot optimized version: 11th of May
-* Parking lot optimized version with tensorflow: 18th of May
-* Car optimized version: 23rd of May
+* simulator ready version: 6th of May
+* parking lot optimized version: 11th of May
+* parking lot optimized version with tensorflow: 18th of May
+* car optimized version: 23rd of May
 
 ### Next Meeting:
 Monday, 30th of April, 9PM PT
@@ -22,6 +22,6 @@ For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Cap
 
 ### Info:
 * Please clone this repo and not the original one from Udacity
-* Please install the native environment to avoid performance issue with the Simulator interacting with the VM 
-* If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md), check also the forums, or ask on slack
+* Please install the native environment to avoid performance issue with the simulator interacting with the VM 
+* If you have problems installing the environment, please see the readme [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/README.md), check also the forums, or ask us or others on slack
 
