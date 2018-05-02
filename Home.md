@@ -8,9 +8,6 @@
 Wednesday, 2nd of May, 9PM PT
 #### Topics:
 * progress on individual nodes
-* performance of simulator/VM when camera images are transmitted
-* updated schedule
-* problems other teams experienced and how to avoid them
 
 ### Tasks:
 * Kevin: DBW Node
