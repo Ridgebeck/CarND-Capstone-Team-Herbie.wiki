@@ -6,9 +6,14 @@
 * Torque = mass * acceleration * radius / T = m * a * r
 
 #### Where can we change the target speed (speed limit)?
-The speed limit can be changed in the waypoint_loader.launch file, line 5. The standard value is 40 km/h, which is equivalent to 24.85 mph.
+The speed limit can be changed in the waypoint_loader.launch file, line 5. The standard value is 40 km/h, which is equivalent to 24.85 mph. Udacity will test at different speeds, so we should verify that our code works for both slower and faster speeds.
 
 `<param name="velocity" value="40" />`
+
+#### Tuning PID controller values
+For tuning the PID controllers it is always great to plot the input and the response to see how the controller reacts. This can be done via the following command:
+
+`rqt_plot /topic_one/twist/linear/x /topic_two/...`
 
 
 #### Possible input of motion profile in form of waypoints:
