@@ -6,4 +6,4 @@ Based on the distance to the red light as well as the speed of the car, a decisi
 
 ![Linear Deceleration Profile](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/slow_down.png)
 
-The smoothness could be further improved by using an S profile instead of a linear deceleration, which would be jerk optimized and provide a higher comfort of the passengers.
+The smoothness could be further improved by using an S profile instead of a linear deceleration, which would be jerk optimized and provide a higher comfort for the passengers.
