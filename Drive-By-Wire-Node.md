@@ -11,7 +11,8 @@ The speed limit can be changed in the waypoint_loader.launch file, line 5. The s
 `<param name="velocity" value="40" />`
 
 #### Tuning PID controller values
-For tuning the PID controllers it is always great to plot the input and the response to see how the controller reacts. This can be done via the following command:
+For tuning the PID controllers it is always great to plot the input and the response to see how the controller reacts. This can be done via the `rqt_plot` command. More info here:
+https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/wiki/ROS-tips-and-tricks
 
 
 
