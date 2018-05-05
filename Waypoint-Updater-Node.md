@@ -9,7 +9,7 @@ The idea is to decelerate the car with a linear profile or constant deceleration
 
 ![Linear Deceleration Profile](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/linear_decel.png)
 
-Based on the distance to the red light as well as the speed of the car, a decision can be made if the car should slow down or should keep the current speed (as it is far away from the light and doesn't have to slow down yet or it is too close to the red light and cannot safely brake). This decision can be made based on the steepness of the velocity profile, which is the deceleration of the car. If it is in between two limits, the car should slow down.
+Based on the distance to the red light as well as the speed of the car, a decision can be made if the car should slow down, should keep the current speed, or accelerate (as it is far away from the light and doesn't have to slow down yet or it is too close to the red light and cannot safely brake). This decision can be made based on the steepness of the velocity profile, which is the deceleration of the car. If it is in between two limits, the car should slow down.
 
 ![Linear Deceleration Profile](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/slow_down.png)
 
