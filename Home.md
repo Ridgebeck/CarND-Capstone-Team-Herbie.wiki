@@ -11,11 +11,8 @@
 Sunday, 6th of May, 9PM PT
 
 #### Topics:
-* progress on DBW node
+* progress on DBW and waypoint_updater nodes
 * update on Tensorflow model
-* update on native installation
-* first tests at different speeds on highway --> Youtube video
-* new member request
 * next steps
 
 ### Tasks:
