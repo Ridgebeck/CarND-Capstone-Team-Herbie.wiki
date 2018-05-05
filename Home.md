@@ -4,6 +4,10 @@
 * parking lot optimized version with tensorflow: 18th of May
 * car optimized version: 23rd of May
 
+### Videos:
+* 1st run: https://youtu.be/fvUb836GSgo
+
+
 ### Next Meeting:
 Friday, 4th of May, 9PM PT
 #### Topics:
