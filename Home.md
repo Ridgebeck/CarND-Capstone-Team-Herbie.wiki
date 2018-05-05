@@ -7,9 +7,9 @@
 ### Videos:
 * 1st run: https://youtu.be/fvUb836GSgo
 
-
 ### Next Meeting:
-Friday, 4th of May, 9PM PT
+Sunday, 6th of May, 9PM PT
+
 #### Topics:
 * progress on DBW node
 * update on Tensorflow model
