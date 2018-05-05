@@ -13,6 +13,7 @@ Friday, 4th of May, 9PM PT
 #### Topics:
 * progress on DBW node
 * update on Tensorflow model
+* update on native installation
 * first tests at different speeds on highway --> Youtube video
 * new member request
 * next steps
