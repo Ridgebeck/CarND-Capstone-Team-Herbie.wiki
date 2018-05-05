@@ -5,9 +5,13 @@
 * car optimized version: 23rd of May
 
 ### Next Meeting:
-Wednesday, 2nd of May, 9PM PT
+Friday, 4th of May, 9PM PT
 #### Topics:
-* progress on individual nodes
+* progress on DBW node
+* update on Tensorflow model
+* first tests at different speeds on highway --> Youtube video
+* new member request
+* next steps
 
 ### Tasks:
 * Kevin: DBW Node
