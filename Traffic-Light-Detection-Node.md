@@ -9,8 +9,14 @@ https://github.com/alex-lechner/Traffic-Light-Classification
 * LISA Traffic Light Dataset
 * Udacity's ROSbag file from Carla
 
-#### configuration
-check ros/src/tl_detector/sim_traffic_light_config.yaml or site_traffic_light_config.yaml
+#### Configuration
+Check `ros/src/tl_detector/sim_traffic_light_config.yaml` or `site_traffic_light_config.yaml`
+
+#### Model
+Path: ros/src/tl_detector/light_classification/model. 
+Which model to use is configured in the yaml files.
+
+
 
 #### Troubleshootings
 * AttributeError: 'module' object has no attribute 'mark_flag_as_required'  
