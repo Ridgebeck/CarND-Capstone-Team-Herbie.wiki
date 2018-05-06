@@ -13,7 +13,7 @@ https://github.com/alex-lechner/Traffic-Light-Classification
 Check `ros/src/tl_detector/sim_traffic_light_config.yaml` or `site_traffic_light_config.yaml`
 
 #### Model
-Path: ros/src/tl_detector/light_classification/model. 
+Path: `ros/src/tl_detector/light_classification/model`.  
 Which model to use is configured in the yaml files.
 
 
