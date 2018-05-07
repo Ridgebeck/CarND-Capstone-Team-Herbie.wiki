@@ -6,6 +6,7 @@
 
 ### Videos:
 * 1st run: https://youtu.be/fvUb836GSgo
+* first PID Test: https://youtu.be/opf0Wxundx0
 
 ### Next Meeting:
 Sunday, 6th of May, 9PM PT
