@@ -9,9 +9,19 @@ The speed limit can be changed in the waypoint_loader.launch file, line 5. The s
 
 `<param name="velocity" value="40" />`
 
+#### PID controller for speed
+The control loop for the velocity follows the same principle as a cruise control. The in and outputs are shown in the following diagram.
+
+![Velocity PID](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/velocity_pid.png)
+
+
 #### Tuning PID controller values
 For tuning the PID controllers it is always great to plot the input and the response to see how the controller reacts. This can be done via the `rqt_plot` command. More info here:
 https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/wiki/ROS-tips-and-tricks
+
+The output should look similar to this:
+![PID Plot](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/constant_decel_1.png)
+
 
 
 
