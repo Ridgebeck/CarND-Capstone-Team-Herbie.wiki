@@ -5,7 +5,7 @@
 * car optimized version: 23rd of May
 
 ### Videos:
-* 1st run: https://youtu.be/fvUb836GSgo
+* 1st run at constant speed: https://youtu.be/fvUb836GSgo
 * first PID Test: https://youtu.be/opf0Wxundx0
 
 ### Next Meeting:
