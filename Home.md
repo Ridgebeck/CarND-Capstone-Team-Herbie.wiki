@@ -9,7 +9,7 @@
 * first PID Test: https://youtu.be/opf0Wxundx0
 
 ### Next Meeting:
-Sunday, 6th of May, 9PM PT
+Thursday, 10th of May, 9PM PT
 
 #### Topics:
 * progress on DBW and waypoint_updater nodes
