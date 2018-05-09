@@ -34,6 +34,17 @@ The decision making process is shown in the following flowchart. When a red ligh
 
 ![Linear Deceleration Waypoints](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/flowchart.png)
 
+After implementing the code for linear deceleration, we tested it in the simulator, still with the red light data coming directly from the simulator. The goal was to see how input and output of the velocity loop would look like.
+
+![Linear Deceleration Waypoints](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/velocity_pid.png)
+
+Therefore we plotted both values (`/twist_cmd/twist/linear/x` and `/current_velocity/twist/linear/x`) via rqt_plot and received the following result. It has to be noted that in order to be able to plot a topic it has to be an array of values and has to have a header with a timestamp, which was not the case for `/current_velocity/twist/linear/x`. The timestamp was added to the header of the topic. For that we had to modify the function `create_twist()` in _bridge.py_.
+
+![Linear Deceleration Waypoints](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/constant_decel_1.png)
+
+We noticed a few problems while running the simulator and looking at the plot, which are shown in the video here: https://youtu.be/opf0Wxundx0
+
+The most problematic situation seemed to be at low speeds, where the velocity command had large steps and the PID could not follow, which either led to an early stop or a jerky motion right before the stop.
 
 
 
