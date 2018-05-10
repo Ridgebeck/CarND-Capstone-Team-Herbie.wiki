@@ -54,8 +54,10 @@ In order to optimize that, a completely new approach for setting the target spee
 
 ![Target Velocity Added](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/target_velocity.png)
 
-This results in a much cleaner signal that allows for a better tuning of the PID parameters and a better response of the car.
+This results in a much cleaner signal which can be seen in the following picture (blue). 
 
 ![Target Velocity](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/clean_signal.png)
+
+The next step was to properly tune the PID parameters. 
 
 The smoothness could be further improved by using an S profile instead of a linear deceleration, which would be jerk optimized and provide a higher comfort for the passengers.
