@@ -44,9 +44,11 @@ Therefore we plotted both values (`/twist_cmd/twist/linear/x` and `/current_velo
 
 We noticed a few problems while running the simulator and looking at the plot, which are shown in the video here: https://youtu.be/opf0Wxundx0
 
-The most problematic situation seemed to be at low speeds, where the velocity command had large steps and the PID could not follow, which either led to an early stop or a jerky motion right before the stop.
+The most problematic situation seemed to be at low speeds, where the velocity command had large steps and the PID could not follow, which either led to an early stop or a jerky motion right before the stop. The reason for that is how the speed command is processed. The waypoints with the target speeds are published to the topic /final_waypoints which the node /pure_pursuit subscribes to. The flow of data looks like this:
 
+![Linear Deceleration Waypoints](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/simplified.png)
 
+We therefore had to look closer at the /pure_pursuit node and how the target velocity is processed to publish a velocity command 
 
 
 The smoothness could be further improved by using an S profile instead of a linear deceleration, which would be jerk optimized and provide a higher comfort for the passengers.
