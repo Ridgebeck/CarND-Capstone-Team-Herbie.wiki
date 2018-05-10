@@ -50,7 +50,12 @@ The most problematic situation seemed to be at low speeds, where the velocity co
 
 We therefore had to look closer at the /pure_pursuit node and how the target velocity is processed to publish a velocity command that the node /dbw_node uses as the input for the PID controller. We noticed that the node took the speed of the next waypoint in front of the car as an input and only modified it once the car was far away from the waypoints. If the car stayed close to the waypoints the velocity command was the same as the target speed of the next waypoint. This explained perfectly the pattern we had seen in the velocity graph, as the steps got larger the slower the car was because it was passing the waypoints slower and the target velocity stayed longer the same.
 
-In order to optimize that, a completely new approach for setting the target speed was needed, which also allowed us to make it a lot simpler. The velocity curve can be easily calculated as v2 = v1 +/- a*t depending if the car is accelerating or decelerating. Just looking at delta t allows us to calculate the target velocity at any point in time accurately, even if the car is in between waypoints.
+In order to optimize that, a completely new approach for setting the target speed was needed, which also allowed us to make it a lot simpler. The velocity curve can be simply calculated as **v2=v1+/-a*t** depending on if the car is accelerating or decelerating. Just looking at delta t allows us to calculate the target velocity at any point in time accurately, even if the car is in between waypoints which results in a smooth velocity profile without any steps.
 
+![Target Velocity Added](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/target_velocity.png)
+
+This results in a much cleaner signal that allows for a better tuning of the PID parameters and a better response of the car.
+
+![Target Velocity](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/clean_signal.png)
 
 The smoothness could be further improved by using an S profile instead of a linear deceleration, which would be jerk optimized and provide a higher comfort for the passengers.
