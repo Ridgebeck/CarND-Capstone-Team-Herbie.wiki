@@ -2,7 +2,7 @@
 * _waypoint_loader.py_ loads x and y coordinates of map waypoints from a csv file in the data folder (by default from _wp_yaw_const.csv_ for the highway simulation). This has to be changed for the parking lot simulation to _churchlot_with_cars.csv_. The path can be modified in the file _waypoint_loader.launch_.
 * _waypoint_loader.py_ publishes a topic with the message type "lane" called /base_waypoints  
 * The target speed (speed limit) is also defined in the file _waypoint_loader.launch_ in km/h, which is then converted into m/s and attached as individual velocity to each waypoint under `lane.waypoints.waypoints.twist.twist.linear.x`. This value should be changed for the different simulations.
-* At the end of the course the velocity of each waypoint is decreased linear until it reaches 0 at the last waypoint. This is a default by Udacity to stop the car after one round. This can be commented out in order to test the car for multiple laps. It also helps to avoid additional efforts when reading the target velocity from /base_waypoints. 
+* At the end of the course the velocity of each waypoint is decreased linear until it reaches 0 at the last waypoint. This is a default by Udacity to stop the car after one round. This can be commented out in order to test the car for multiple laps. It also helps to avoid additional efforts when reading the target velocity from /base_waypoints.
 
 #### Linear Deceleration
 The idea is to decelerate the car with a linear profile or constant deceleration. The profile has to be created with modified waypoints based on the position of the red traffic light relative to the car's current position. Following the basic formula for constant acceleration:
