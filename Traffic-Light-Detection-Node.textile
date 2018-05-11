@@ -24,7 +24,7 @@ Which model to use is configured in the yaml files.
 * install more package. 
   pip install matplotlib
   pip install Pillow
-* if you see the following error, please make sure clean up your train_dir: 
+* if you see the following error, please make sure clean up your train_dir
 
 #### Troubleshootings
 * AttributeError: 'module' object has no attribute 'mark_flag_as_required'  
