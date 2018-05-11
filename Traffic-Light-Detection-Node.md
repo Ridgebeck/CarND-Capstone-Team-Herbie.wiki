@@ -16,7 +16,7 @@ Check `ros/src/tl_detector/sim_traffic_light_config.yaml` or `site_traffic_light
 Path: `ros/src/tl_detector/light_classification/model`.  
 Which model to use is configured in the yaml files.
 
-#### train with AWS: 
+#### Train with AWS: 
 * please make sure it has enough graphic memory for training. you can use p2.xlarge, g3 4x large has better GPU performance, but only have 8G graphic memory. 
 * when use udacity-carnd-advanced-deep-learning image, need reinstall python 3.5. Run the following command firstly, then install other module. 
   conda create -n py35 python=3.5
