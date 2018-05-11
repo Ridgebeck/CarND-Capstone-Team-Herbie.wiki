@@ -19,8 +19,10 @@ Which model to use is configured in the yaml files.
 #### Train with AWS: 
 * please make sure it has enough graphic memory for training. you can use p2.xlarge, g3 4x large has better GPU performance, but only have 8G graphic memory. 
 * when use udacity-carnd-advanced-deep-learning image, need reinstall python 3.5. Run the following command firstly, then install other module. 
-  conda create -n py35 python=3.5
-  source activate py35
+
+1. conda create -n py35 python=3.5
+2. source activate py35
+
 * install more package. 
   pip install matplotlib
   pip install Pillow
