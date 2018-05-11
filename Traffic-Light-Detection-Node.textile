@@ -26,12 +26,6 @@ Which model to use is configured in the yaml files.
   pip install Pillow
 * if you see the following error, please make sure clean up your train_dir: 
 
-/ExponentialMovingAverage not found in checkpoint
- 2017-07-02 22:59:48.794763: W tensorflow/core/framework/op_kernel.cc:1165] Not found: Key BoxPredictor_1/ClassPredictor/biases not fo
- und in checkpoint
-
-
-
 #### Troubleshootings
 * AttributeError: 'module' object has no attribute 'mark_flag_as_required'  
 If you get this message when trying to export the model, you need to upgrade your TL to 1.4.  
