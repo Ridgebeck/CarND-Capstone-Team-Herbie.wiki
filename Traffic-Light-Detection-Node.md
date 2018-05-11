@@ -16,6 +16,9 @@ Check `ros/src/tl_detector/sim_traffic_light_config.yaml` or `site_traffic_light
 Path: `ros/src/tl_detector/light_classification/model`.  
 Which model to use is configured in the yaml files.
 
+#### train with AWS: 
+* please make sure it has enough graphic memory for training. you can use p2.xlarge, g3 4x large has better GPU performance, but only have 8G graphic memory. 
+* 
 
 
 #### Troubleshootings
