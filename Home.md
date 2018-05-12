@@ -6,10 +6,10 @@
 
 ### Videos:
 * 1st run at constant speed: https://youtu.be/fvUb836GSgo
-* first PID Test: https://youtu.be/opf0Wxundx0
+* linear velocity profile, 1st test: https://youtu.be/opf0Wxundx0
 
 ### Next Meeting:
-Thursday, 10th of May, 9PM PT
+Friday, 11th of May, 9PM PT
 
 #### Topics:
 * progress on DBW and waypoint_updater nodes
