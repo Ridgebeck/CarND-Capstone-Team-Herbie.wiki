@@ -9,7 +9,7 @@
 * linear velocity profile, 1st test: https://youtu.be/opf0Wxundx0
 
 ### Next Meeting:
-Friday, 11th of May, 9PM PT
+Monday, 14th of May, 9PM PT
 
 #### Topics:
 * progress on DBW and waypoint_updater nodes
