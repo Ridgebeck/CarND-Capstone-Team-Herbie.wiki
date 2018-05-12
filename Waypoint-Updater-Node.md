@@ -58,6 +58,8 @@ This results in a much cleaner signal which can be seen in the following picture
 
 ![Target Velocity](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/clean_signal.png)
 
-The next step was to properly tune the PID parameters. 
+The next step was to change the linear profile to a S curve velocity profile with limited jerk values. The curves only calculated a limited jerk profile between the current velocity of the car and the target velocity (either the speed limit or zero) without looking at the current acceleration of the car. Therefore the transitions between accelerating and decelerating, e.g. when a red light was recognized while the car was still accelerating were not yet jerk limited. The following graph illustrates this behavior.
 
-The smoothness could be further improved by using an S profile instead of a linear deceleration, which would be jerk optimized and provide a higher comfort for the passengers.
+![Target Velocity](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/s_curve_no_transition.png)
+
+The next step was to properly tune the PID parameters in the node `/DBW_node`. 
