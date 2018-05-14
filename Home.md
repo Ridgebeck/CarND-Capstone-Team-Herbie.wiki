@@ -7,6 +7,7 @@
 ### Videos:
 * 1st run at constant speed: https://youtu.be/fvUb836GSgo
 * linear velocity profile, 1st test: https://youtu.be/opf0Wxundx0
+* Yaw Controller: https://youtu.be/UF49wduHO4U
 
 ### Next Meeting:
 Monday, 14th of May, 9PM PT
