@@ -10,7 +10,7 @@
 * Yaw Controller: https://youtu.be/UF49wduHO4U
 
 ### Next Meeting:
-Monday, 14th of May, 9PM PT
+Friday, 18th of May, 9PM PT
 
 #### Topics:
 * progress on DBW and waypoint_updater nodes
