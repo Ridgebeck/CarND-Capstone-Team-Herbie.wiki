@@ -58,8 +58,16 @@ This results in a much cleaner signal which can be seen in the following picture
 
 ![Target Velocity](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/clean_signal.png)
 
-The next step was to change the linear profile to a S curve velocity profile with limited jerk values. The curves only calculated a limited jerk profile between the current velocity of the car and the target velocity (either the speed limit or zero) without looking at the current acceleration of the car. Therefore the transitions between accelerating and decelerating, e.g. when a red light was recognized while the car was still accelerating were not yet jerk limited. The following graph illustrates this behavior.
+The next step was to change the linear profile to a S curve velocity profile with limited jerk values. The first version was a simple s curve with no linear velocity section in between. The calculations were adapted taken from the following document: http://www.et.byu.edu/~ered/ME537/Notes/Ch5.pdf
 
-![Target Velocity](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/s_curve_no_transition.png)
+The implementation yielded results as seen in the following graph:
+![S curve 1](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/s_curve_no_transition.png)
+
+This method has still a disadvantage, which is especially noticeable at higher speed deltas, when the car has to stop in a specified distance. In order to achieve this, the jerk values have to be calculated so that the concave and convex periods are taking half of the total time respectively. This can lead to a fairly long period at the beginning and end of the velocity profile, as acceleration and jerk can not be chosen independently. An approach that is closer to how a human driver behavior would therefore be an S curve profile with a linear acceleration period in between the concave and convex periods.
+
+This was therefore implemented. The results can be seen here:
+![S curve 2](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/blob/master/imgs/wiki/s_curve_linear.png)
+
+The curves only calculated a limited jerk profile between the current velocity of the car and the target velocity (either the speed limit or zero) without looking at the current acceleration of the car. Therefore the transitions between accelerating and decelerating, e.g. when a red light was recognized while the car was still accelerating were not yet jerk limited.
 
 The next step was to properly tune the PID parameters in the node `/DBW_node`. 
