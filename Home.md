@@ -10,18 +10,11 @@
 * Yaw Controller: https://youtu.be/UF49wduHO4U
 
 ### Next Meeting:
-Friday, 18th of May, 9PM PT
+Sunday, 20th of May, 9PM PT
 
 #### Topics:
-* progress on DBW and waypoint_updater nodes
-* update on Tensorflow model
-* next steps
-
-### Tasks:
-* Kevin: DBW Node
-* Li: TL detector Node, TL classifier
-* Ming: TL classifier (tensorflow)
-* Nik: Waypoint Updater Node, help with TL classifier when done
+* new model, and the accuracy in simulator
+* first submission of simulator version
 
 For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/projects/2).
 
