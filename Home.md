@@ -10,11 +10,12 @@
 * Yaw Controller: https://youtu.be/UF49wduHO4U
 
 ### Next Meeting:
-Sunday, 20th of May, 9PM PT
+Thursday, 24th of May, 9PM PT
 
 #### Topics:
-* new model, and the accuracy in simulator
 * first submission of simulator version
+* real world data model
+* next steps
 
 For more detailed tasks please see [here](https://github.com/Ridgebeck/CarND-Capstone-Team-Herbie/projects/2).
 
